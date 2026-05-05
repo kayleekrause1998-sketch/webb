@@ -1,0 +1,89 @@
+@import url("https://use.typekit.net/adf3wqq.css");
+@import url("https://use.typekit.net/lkw0vlj.css");
+@import url("https://use.typekit.net/ssc7llg.css");
+
+
+h1{text-align: center;}
+
+.box {
+  padding: 1em;
+  border: 5px solid #ccc;
+}
+
+.center {align-content: center; float:right}
+
+.right-box {
+  width: 300px;
+  margin-left: auto;      
+    text-align: justify;
+   ;}
+
+.float-imgr {
+  float: right;
+  margin-right: 15px;
+  width: 150px;
+}
+
+.left-img {
+  float: left;
+  margin-right: 10px; 
+    width: 150px; }
+
+.left-box {
+  width: 75%;
+  margin-right: auto;    
+    text-align: left;
+  }
+
+.wide-text {
+  width: 75%;
+  margin-right: auto;
+}
+
+
+
+
+
+
+
+    
+    
+    
+    
+*{background-color: black}
+
+.p {color: rgb(255, 255, 255)}
+
+
+
+.p5-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.p5-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.p5-layer canvas {
+  display: block;
+}
+
+.p5-content {
+  position: relative;
+  z-index: 1;
+}
+
+.p5-clickable {
+  pointer-events: auto;
+}
+
+.has-p5-cursor {
+  cursor: none;
+}          
+
+
+      
